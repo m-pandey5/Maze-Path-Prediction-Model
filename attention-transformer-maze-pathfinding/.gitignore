@@ -1,0 +1,24 @@
+# Assignment handout (not part of submission)
+col774_ass4.pdf
+
+# Datasets (not submitted per assignment guidelines)
+*.csv
+data/
+datasets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

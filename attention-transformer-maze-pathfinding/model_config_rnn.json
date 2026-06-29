@@ -1,0 +1,9 @@
+{
+  "embedding_dim": 128,
+  "hidden_dim": 512,
+  "num_layers": 2,
+  "max_output_len": 38,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "epochs": 20
+}
